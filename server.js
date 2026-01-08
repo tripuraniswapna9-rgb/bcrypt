@@ -5,7 +5,7 @@ const bcrypt=require('bcrypt');
 
 const app =express();
 app.use(express.json());
-mongoose.connect('mongodb+srv://smilyswapna90:santhitripurani@cluster0.hngajkc.mongodb.net/').then(
+mongoose.connect('mongodb+srv://smilyswapna90:<password>@cluster0.hngajkc.mongodb.net/').then(
     () => console.log('connected to db..')).catch(err =>console.log(err))
 
     app.post('/signup', async(req,res) =>{
